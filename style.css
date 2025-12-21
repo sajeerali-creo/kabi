@@ -2231,6 +2231,109 @@ textarea {
   transform: scaleX(-1);
 }
 
+/* Keep animation predictable, isolate bidi */
+.logo-slider {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* Make track stable (better than inline-block for Arabic + transforms) */
+.logo-slider .slider-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  white-space: nowrap;
+  will-change: transform;
+  animation: scroll-ltr 50s linear infinite;
+}
+
+/* Items */
+.logo-slider .slide {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 40px;
+}
+
+/* Prevent bidi mixing during transforms */
+.logo-slider .slide,
+.logo-slider .slide * {
+  unicode-bidi: isolate;
+}
+
+/* If logos are TEXT (Arabic) */
+.logo-slider .slide span,
+.logo-slider .slide a,
+.logo-slider .slide p,
+.logo-slider .slide div,
+.logo-slider .slide strong,
+.logo-slider .slide em,
+.logo-slider .slide h1,
+.logo-slider .slide h2,
+.logo-slider .slide h3,
+.logo-slider .slide h4,
+.logo-slider .slide h5,
+.logo-slider .slide h6 {
+  direction: rtl;
+  unicode-bidi: isolate;
+  display: inline-block;
+  white-space: nowrap;
+  line-height: 1.7;
+  padding: 0.18em 0;
+
+  /* Override global Rubik !important for Arabic rendering */
+  font-family: "FS Albert Arabic Web", "Cairo", "Noto Kufi Arabic",
+    "Noto Naskh Arabic", Arial, sans-serif !important;
+
+  text-rendering: geometricPrecision;
+  font-kerning: normal;
+}
+
+/* If gradient text is used inside slider, prevent clipping */
+.logo-slider .gradient-text,
+.logo-slider .text-hyrdd,
+.logo-slider .text-inviews,
+.logo-slider .text-jobbit,
+.logo-slider .text-inviews-gradient,
+.logo-slider .text-hyrdd-gradient {
+  display: inline-block;
+  direction: rtl;
+  unicode-bidi: isolate;
+  line-height: 1.7 !important;
+  padding: 0.18em 0 !important;
+}
+
+/* SVG can clip during transform */
+.logo-slider .slide svg {
+  overflow: visible;
+}
+
+/* Keep your img style */
+.logo-slider .slide img {
+  height: 50px;
+  max-width: 100%;
+  filter: brightness(0) invert(1);
+  opacity: 0.8;
+  transition: opacity 0.3s;
+}
+
+.logo-slider .slide img:hover {
+  opacity: 1;
+}
+
+/* RTL scroll: use dedicated keyframes (more reliable) */
+.logo-slider .slider-track.rtl {
+  animation: scroll-rtl 50s linear infinite;
+}
+
+@keyframes scroll-ltr {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+@keyframes scroll-rtl {
+  from { transform: translateX(-50%); }
+  to   { transform: translateX(0); }
+}
 
 /*# sourceMappingURL=main.css.map */
 /*# sourceMappingURL=main.css.map */

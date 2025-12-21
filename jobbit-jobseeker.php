@@ -281,7 +281,7 @@
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-lg-12 text-center mb-5" data-aos="zoom-out">
-                <h2 class="h1 text-white">What Makes <span class="text-jobbit">JOBBIT</span> Different?</h2>
+                <h2 class="h1 text-white text-jobbit">What Makes JOBBIT Different?</h2>
             </div>
             <div class="col-lg-10">
                 <div class="row">
