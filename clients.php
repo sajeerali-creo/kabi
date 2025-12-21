@@ -7,7 +7,7 @@
     <div class="container">
         <div class="row align-items-center text-center justify-content-center text-center">
             <div class="col-lg-12" data-aos="zoom-out">
-                <h1 class="h1">Our Partners of <span class="text-green">Success</span></h1>
+                <h1 class="h1 gradient-text">Our Partners of Success</h1>
                 <p class="paragraph text-white mt-5 w-100 w-lg-70 m-auto">We have helped our clients achieve
                     superior digital transformation in their human capital practices putting them at the
                     forefront of HR technology innovation.</p>

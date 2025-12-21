@@ -65,64 +65,17 @@ $(document).ready(function () {
   });
 });
 
-// ✅ Unified Number Counter Animation
-document.addEventListener("DOMContentLoaded", () => {
-  const counters = document.querySelectorAll(".stat-number");
-
-  const animateCount = (el) => {
-    const target = parseInt(el.getAttribute("data-target"), 10);
-    const duration = 2000; // 2 seconds
-    let startTime = null;
-
-    const step = (timestamp) => {
-      if (!startTime) startTime = timestamp;
-      const progress = timestamp - startTime;
-      const current = Math.min(Math.floor((progress / duration) * target), target);
-      el.textContent = current.toLocaleString();
-
-      if (current < target) {
-        requestAnimationFrame(step);
-      }
-    };
-
-    requestAnimationFrame(step);
-  };
-
-  const observer = new IntersectionObserver(
-    (entries, observer) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          animateCount(entry.target);
-          observer.unobserve(entry.target); // run once
-        }
-      });
-    },
-    { threshold: 0.5 }
-  );
-
-  counters.forEach((counter) => observer.observe(counter));
-});
-
-
 
 // swiper slider
-const swiper = new Swiper(".mySwiper", {
-  slidesPerView: 1,
-  spaceBetween: 42,
-  navigation: {
-    nextEl: ".swiper-button-next",
-    prevEl: ".swiper-button-prev",
-  },
-  loop: true,
-  breakpoints: {
-    768: {
-      slidesPerView: 1,
-    },
-    1024: {
-      slidesPerView: 4,
-    },
-  },
-});
+if (typeof Swiper !== "undefined" && document.querySelector(".mySwiper")) {
+  const swiper = new Swiper(".mySwiper", {
+    slidesPerView: 1,
+    spaceBetween: 42,
+    navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
+    loop: true,
+    breakpoints: { 768: { slidesPerView: 1 }, 1024: { slidesPerView: 4 } },
+  });
+}
 
 
 // FAQ
@@ -161,27 +114,22 @@ document.querySelectorAll('.faq-section').forEach(section => {
 const slides = document.querySelectorAll(".slide");
 let currentIndex = 0;
 
-function showSlide(index) {
-  slides.forEach(slide => slide.classList.remove("active"));
-  slides[index].classList.add("active");
+if (slides.length) {
+  function showSlide(index) {
+    slides.forEach(slide => slide.classList.remove("active"));
+    slides[index].classList.add("active");
 
-  // Remove old event listeners by cloning and replacing buttons
-  const currentSlide = slides[index];
-  const nextBtn = currentSlide.querySelector(".next");
-  const prevBtn = currentSlide.querySelector(".prev");
+    const currentSlide = slides[index];
+    const nextBtn = currentSlide.querySelector(".next");
+    const prevBtn = currentSlide.querySelector(".prev");
 
-  nextBtn.onclick = (e) => {
-    e.preventDefault();
-    currentIndex = (currentIndex + 1) % slides.length;
-    showSlide(currentIndex);
-  };
+    if (nextBtn) nextBtn.onclick = (e) => { e.preventDefault(); currentIndex = (currentIndex + 1) % slides.length; showSlide(currentIndex); };
+    if (prevBtn) prevBtn.onclick = (e) => { e.preventDefault(); currentIndex = (currentIndex - 1 + slides.length) % slides.length; showSlide(currentIndex); };
+  }
 
-  prevBtn.onclick = (e) => {
-    e.preventDefault();
-    currentIndex = (currentIndex - 1 + slides.length) % slides.length;
-    showSlide(currentIndex);
-  };
+  showSlide(currentIndex);
 }
+
 
 // Initialize first slide
 showSlide(currentIndex);
@@ -189,30 +137,59 @@ showSlide(currentIndex);
 
 // logo slider Toggle animation direction based on page direction 
 const track = document.getElementById('slider-track');
-if (document.dir === 'rtl') {
+if (track && document.dir === 'rtl') {
   track.classList.add('rtl');
 }
 
 // load number§
 // Animate number only once when visible
 // Animate number only once when visible
-const statNumbers = document.querySelectorAll('.stat-number');
+(function () {
+  function animatePercentCounter(el) {
+    if (el.dataset.animated === "1") return;
 
-const animateCount = (el) => {
-  const target = +el.getAttribute('data-target');
-  const speed = 50;
-  const update = () => {
-    const current = +el.innerText.replace(/,/g, '');
-    const increment = Math.ceil(target / speed);
-    if (current < target) {
-      el.innerText = Math.min(current + increment, target).toLocaleString();
-      requestAnimationFrame(update);
-    } else {
-      el.innerText = target.toLocaleString();
+    const target = parseInt(el.getAttribute("data-target"), 10);
+    if (isNaN(target)) return;
+
+    el.dataset.animated = "1";
+
+    const duration = 1200;
+    const start = performance.now();
+
+    function step(now) {
+      const p = Math.min((now - start) / duration, 1);
+      const val = Math.floor(p * target);
+      el.textContent = val + "%";
+      if (p < 1) requestAnimationFrame(step);
     }
-  };
-  update();
-};
+
+    requestAnimationFrame(step);
+  }
+
+  function isInView(el) {
+    const r = el.getBoundingClientRect();
+    return r.top < window.innerHeight * 0.85 && r.bottom > 0;
+  }
+
+  function run() {
+    document.querySelectorAll(".counter").forEach((el) => {
+      if (isInView(el)) animatePercentCounter(el);
+    });
+  }
+
+  // Run after everything is more likely rendered (WP/Elementor)
+  window.addEventListener("load", () => {
+    run();
+    window.addEventListener("scroll", run, { passive: true });
+  });
+
+  // If AOS is present, also re-run after AOS refresh
+  document.addEventListener("aos:in", run);
+})();
+
+
+
+
 
 // Use IntersectionObserver to trigger animation on scroll
 

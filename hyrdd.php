@@ -31,7 +31,7 @@
     <div class="container">
         <div class="row">
             <div class="col-lg-12 text-center" data-aos="zoom-out">
-                <h2 class="h1 text-white">What Makes <span class="text-hyrdd">HYRDD</span> Different?</h2>
+                <h2 class="h1 text-white text-hyrdd-gradient">What Makes HYRDD Different?</h2>
                 <p class="text-white opacity-50 w-100 w-lg-70 m-auto mt-4">
                     HYRDD doesn’t just track applicants—it evaluates, learns, and improves. With built-in
                     Agentic AI and automation across workflows, it delivers a new level of control and
@@ -184,39 +184,32 @@
                                         <img src="/wp-content/uploads/2025/07/ai-icon.svg" alt="">
                                     </div>
                                     <div>
-                                        <h3 class="fs-5 text-white">AI-Powered Technical & Behavioral Interviews –
-                                            Smarter chats, fairer scores
+                                        <h3 class="fs-5 text-white">AI-Powered Technical & Behavioral Interviews – Smarter chats, fairer scores
                                         </h3>
                                         <div class="d-flex gap-3">
                                             <div class="line-bullet"></div>
-                                            <p class="paragraph text-white">Asks role-specific questions
-                                                <span class="opacity-50"> on the spot, tailored to each CV.</span>
+                                            <p class="paragraph text-white opacity-50">Asks role-specific questions on the spot, tailored to each CV.
                                             </p>
                                         </div>
                                         <div class="d-flex gap-3">
                                             <div class="line-bullet"></div>
-                                            <p class="paragraph text-white">Watches words, tone, and thinking speed
-                                                <span class="opacity-50"> to capture soft and hard skills
-                                                    together.</span>
+                                            <p class="paragraph text-white opacity-50">Watches words, tone, and thinking speed to capture soft and hard skills
+                                                    together.
                                             </p>
                                         </div>
                                         <div class="d-flex gap-3">
                                             <div class="line-bullet"></div>
-                                            <p class="paragraph text-white">Scores instantly with a clear pass-fail band
-                                                <span class="opacity-50"> and model answers for reference.</span>
+                                            <p class="paragraph text-white opacity-50">Scores instantly with a clear pass-fail band and model answers for reference.
                                             </p>
                                         </div>
                                         <div class="d-flex gap-3">
                                             <div class="line-bullet"></div>
-                                            <p class="paragraph text-white opacity-50">Cuts human bias
-                                                links
-                                                <span class="opacity-1"> by using the same structured rubric every time.
+                                            <p class="paragraph text-white opacity-50">Cuts human bias links by using the same structured rubric every time.
                                             </p>
                                         </div>
                                         <div class="d-flex gap-3">
                                             <div class="line-bullet"></div>
-                                            <p class="paragraph text-white opacity-50">Feeds results back into hiring AI
-                                                hire, <span class="opacity-1"> so future interviews get sharper.</span>
+                                            <p class="paragraph text-white opacity-50">Feeds results back into hiring AI hire, so future interviews get sharper.</span>
                                             </p>
                                         </div>
                                         <!-- Add other content here -->
@@ -245,35 +238,31 @@
                                         </h3>
                                         <div class="d-flex gap-3">
                                             <div class="line-bullet"></div>
-                                            <p class="paragraph text-white">Syncs with Google, Outlook, and Teams
-                                                <span class="opacity-50"> to find the earliest common slot.</span>
+                                            <p class="paragraph text-white opacity-50">Syncs with Google, Outlook, and Teams to find the earliest common slot.
                                             </p>
                                         </div>
                                         <div class="d-flex gap-3">
                                             <div class="line-bullet"></div>
-                                            <p class="paragraph text-white">Lets candidates pick—or swap—a time
-                                                <span class="opacity-50"> within rules you set, no email
-                                                    ping-pong.</span>
+                                            <p class="paragraph text-white opacity-50">Lets candidates pick—or swap—a time within rules you set, no email
+                                                    ping-pong.
                                             </p>
                                         </div>
                                         <div class="d-flex gap-3">
                                             <div class="line-bullet"></div>
-                                            <p class="paragraph text-white">Adds automatic buffers
-                                                <span class="opacity-50"> for prep or travel so no one feels
-                                                    rushed.</span>
+                                            <p class="paragraph text-white opacity-50">Adds automatic buffers for prep or travel so no one feels
+                                                    rushed.
                                             </p>
                                         </div>
                                         <div class="d-flex gap-3">
                                             <div class="line-bullet"></div>
                                             <p class="paragraph text-white opacity-50">Sends polite reminders and backup
-                                                links
-                                                <span class="opacity-1"> to slash no-shows.
+                                                links o slash no-shows.
                                             </p>
                                         </div>
                                         <div class="d-flex gap-3">
                                             <div class="line-bullet"></div>
                                             <p class="paragraph text-white opacity-50">Updates dashboards in real time
-                                                hire, <span class="opacity-1"> so recruiters see confirmed slots at a
+                                                hire, so recruiters see confirmed slots at a
                                                     glance.
                                             </p>
                                         </div>
@@ -303,36 +292,37 @@
                                         </h3>
                                         <div class="d-flex gap-3">
                                             <div class="line-bullet"></div>
-                                            <p class="paragraph text-white">Creates clear, bias-free text tuned to role,
-                                                <span class="opacity-50"> seniority, and industry.</span>
+                                            <p class="paragraph text-white opacity-50">Creates clear, bias-free text
+                                                tuned to role,
+                                                seniority, and industry.
                                             </p>
                                         </div>
                                         <div class="d-flex gap-3">
                                             <div class="line-bullet"></div>
-                                            <p class="paragraph text-white">Highlights skills and KPIs,
-                                                <span class="opacity-50"> not vague buzzwords, to attract the right
-                                                    talent.</span>
+                                            <p class="paragraph text-white opacity-50">Highlights skills and KPIs,
+                                                not vague buzzwords, to attract the right
+                                                talent.
                                             </p>
                                         </div>
                                         <div class="d-flex gap-3">
                                             <div class="line-bullet"></div>
-                                            <p class="paragraph text-white">Uses market-aligned language
-                                                <span class="opacity-50"> so jobs rank higher on boards and
-                                                    search.</span>
+                                            <p class="paragraph text-white opacity-50">Uses market-aligned language
+                                                so jobs rank higher on boards and
+                                                search.
                                             </p>
                                         </div>
                                         <div class="d-flex gap-3">
                                             <div class="line-bullet"></div>
                                             <p class="paragraph text-white opacity-50">Auto-localises for region
-                                                <span class="opacity-1"> or language with one click.</span>
+                                                or language with one click.
 
                                             </p>
                                         </div>
                                         <div class="d-flex gap-3">
                                             <div class="line-bullet"></div>
                                             <p class="paragraph text-white opacity-50">Boosts candidate engagement
-                                                hire, <span class="opacity-1"> with crisp structure and clear next
-                                                    steps.</span>
+                                                hire, with crisp structure and clear next
+                                                steps.
                                             </p>
                                         </div>
                                         <!-- Add other content here -->
@@ -361,35 +351,32 @@
                                         </h3>
                                         <div class="d-flex gap-3">
                                             <div class="line-bullet"></div>
-                                            <p class="paragraph text-white">Live funnel view
-                                                <span class="opacity-50"> shows where applicants drop off and
-                                                    why.</span>
+                                            <p class="paragraph text-white opacity-50">Live funnel view shows where
+                                                applicants drop off and why.
                                             </p>
                                         </div>
                                         <div class="d-flex gap-3">
                                             <div class="line-bullet"></div>
-                                            <p class="paragraph text-white">Time-to-hire, cost, and quality metrics
-                                                <span class="opacity-50"> refresh with each action.</span>
+                                            <p class="paragraph text-white opacity-50">Time-to-hire, cost, and quality
+                                                metrics refresh with each action.
                                             </p>
                                         </div>
                                         <div class="d-flex gap-3">
                                             <div class="line-bullet"></div>
-                                            <p class="paragraph text-white">Diversity and bias indicators
-                                                <span class="opacity-50"> keep hiring fair and balanced.</span>
+                                            <p class="paragraph text-white opacity-50">Diversity and bias indicators
+                                                keep hiring fair and balanced.
                                             </p>
                                         </div>
                                         <div class="d-flex gap-3">
                                             <div class="line-bullet"></div>
                                             <p class="paragraph text-white opacity-50">Predictive insights flag future
-                                                talent gaps
-                                                <span class="opacity-1"> before they hit.</span>
+                                                talent gaps before they hit.
                                             </p>
                                         </div>
                                         <div class="d-flex gap-3">
                                             <div class="line-bullet"></div>
                                             <p class="paragraph text-white opacity-50">One-click exports feed HRIS or BI
-                                                tools
-                                                hire, <span class="opacity-1">no manual spreadsheets needed.</span>
+                                                tools hire, no manual spreadsheets needed.
                                             </p>
                                         </div>
                                         <!-- Add other content here -->
@@ -411,7 +398,7 @@
     <div class="container">
         <div class="row">
             <div class="col-lg-12 text-center" data-aos="zoom-out">
-                <h2 class="h1 text-white">Who Benefits from <span class="text-hyrdd">HYRDD?</span></h2>
+                <h2 class="h1 text-white text-hyrdd-gradient">Who Benefits from HYRDD?</h2>
                 <p class="text-white opacity-50 w-100 w-lg-70 m-auto mt-4">
                     Whether you're building national workforces or scaling startups, KABi adapts to your
                     mission.
@@ -465,7 +452,7 @@
     <div class="container">
         <div class="row">
             <div class="col-lg-12 text-center" data-aos="zoom-out">
-                <h2 class="h1 text-white">Why Leading Organizations Choose <span class="text-hyrdd">HYRDD</span>
+                <h2 class="h1 text-white text-hyrdd-gradient">Why Leading Organizations Choose HYRDD
                 </h2>
             </div>
         </div>
@@ -514,7 +501,7 @@
     <div class="container">
         <div class="row">
             <div class="col-lg-12 text-center" data-aos="zoom-out">
-                <h2 class="h1 text-white"><span class="text-hyrdd">HYRDD</span> in Action: Success Stories</h2>
+                <h2 class="h1 text-white">HYRDD in Action: Success Stories</h2>
             </div>
         </div>
     </div>

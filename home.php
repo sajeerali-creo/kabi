@@ -6,9 +6,8 @@
 <section class="padding-top pb-5">
     <div class="container">
         <div class="row justify-content-between text-center position-relative">
-            <div class="w-100 m-auto" data-aos="zoom-out">
-                <h1 class="h1 text-white">Disrupting Classical  
-                    <span class="gradient-text">Hiring & Assessment with the Power of AI</span>
+            <div class="w-100 m-auto w-lg-70" data-aos="zoom-out">
+                <h1 class="h1 text-white gradient-text">Disrupting Classical Hiring & Assessment with the Power of AI
                 </h1>
                 <p class="paragraph text-white opacity-50 py-4">
                     We empower HR leaders with smart recruitment and assessment solutions
@@ -129,9 +128,8 @@
     <div class="container">
         <div class="row justify-content-between align-items-center">
             <div class="col-lg-5 text-center text-lg-start">
-                <h2 class="h1 text-white">Reimagining Talent with <span class="text-green">Agentic AI</span>
-                </h2>
-                <p class="paragraph text-white opacity-50">KABi delivers a unified ecosystem of AI-powered
+                <h2 class="h1 text-white text-left gradient-text">Reimagining Talent with Agentic AI</h2>
+                <p class="paragraph text-white opacity-50 text-left">KABi delivers a unified ecosystem of AI-powered
                     solutions that transform how organizations hire, assess, and develop talent across the Gulf
                     and beyond.</p>
             </div>
@@ -266,10 +264,9 @@
                         <div class="carousel-item active">
                             <div class="row justify-content-between flex-column-reverse flex-lg-row align-items-center">
                                 <div class="col-lg-5 text-center text-lg-start">
-                                    <h2 class="h2 text-white mb-5 w-100 w-lg-70"><span
-                                            class="gradient-text">AI-Powered</span> Job
+                                    <h2 class="h2 text-white mb-5 w-100 w-lg-70 text-left gradient-text">AI-Powered Job
                                         Description Generator</h2>
-                                    <p class="paragraph text-white opacity-50">Save time and effort with our
+                                    <p class="paragraph text-white opacity-50 text-left">Save time and effort with our
                                         intelligent job description generator, crafting tailored descriptions
                                         instantly—no expertise required.</p>
                                 </div>
@@ -281,10 +278,8 @@
                         <div class="carousel-item">
                             <div class="row justify-content-between flex-column-reverse flex-lg-row align-items-center">
                                 <div class="col-lg-5 text-center text-lg-start">
-                                    <h2 class="h2 text-white mb-5 w-100 w-lg-70"><span class="gradient-text">Agentic
-                                            AI</span>
-                                        Candiate Matching</h2>
-                                    <p class="paragraph text-white opacity-50">Unlock the potential of
+                                    <h2 class="h2 text-white mb-5 w-100 w-lg-70 text-left gradient-text">Agentic AI Candiate Matching</h2>
+                                    <p class="paragraph text-white opacity-50 text-left">Unlock the potential of
                                         AI-powered candidate matching for instant, unbiased recommendations.
                                         Discover hidden talent and gain valuable insights on candidate fit.</p>
                                 </div>
@@ -296,11 +291,9 @@
                         <div class="carousel-item">
                             <div class="row justify-content-between flex-column-reverse flex-lg-row align-items-center">
                                 <div class="col-lg-5 text-center text-lg-start">
-                                    <h2 class="h2 text-white mb-5 w-100 w-lg-70">Smart <span
-                                            class="gradient-text">Interview
-                                            Scheduling</span>
+                                    <h2 class="h2 text-white mb-5 w-100 w-lg-70 text-left gradient-text">Smart Interview Scheduling
                                     </h2>
-                                    <p class="paragraph text-white opacity-50">Save time and effort with our
+                                    <p class="paragraph text-white opacity-50 text-left">Save time and effort with our
                                         intelligent job description generator, crafting tailored descriptions
                                         instantly—no expertise required.</p>
                                 </div>
@@ -312,11 +305,9 @@
                         <div class="carousel-item">
                             <div class="row justify-content-between flex-column-reverse flex-lg-row align-items-center">
                                 <div class="col-lg-5 text-center text-lg-start">
-                                    <h2 class="h2 text-white mb-5 w-100 w-lg-70"><span class="gradient-text">AI-Powered
-                                        </span>Technical
-                                        Interviews
+                                    <h2 class="h2 text-white mb-5 w-100 w-lg-70 text-left gradient-text">AI-Powered Technical Interviews
                                     </h2>
-                                    <p class="paragraph text-white opacity-50">Enhance your hiring with
+                                    <p class="paragraph text-white opacity-50 text-left">Enhance your hiring with
                                         AI-suggested questions, auto-generated model answers, and video
                                         analysis, providing intelligent shortlisting recommendations—all
                                         tailored to the job role.</p>
@@ -329,11 +320,9 @@
                         <div class="carousel-item">
                             <div class="row justify-content-between flex-column-reverse flex-lg-row align-items-center">
                                 <div class="col-lg-5 text-center text-lg-start">
-                                    <h2 class="h2 text-white mb-5 w-100 w-lg-70"><span
-                                            class="gradient-text">AI-Powered</span>Psychometric
-                                        Assessment
+                                    <h2 class="h2 text-white mb-5 w-100 w-lg-70 text-left gradient-text">AI-Powered Psychometric Assessment
                                     </h2>
-                                    <p class="paragraph text-white opacity-50">Evaluate key behavioral
+                                    <p class="paragraph text-white opacity-50 text-left">Evaluate key behavioral
                                         competencies to ensure cultural fit and role alignment—all powered by
                                         advanced AI.</p>
                                 </div>
@@ -345,10 +334,8 @@
                         <div class="carousel-item">
                             <div class="row justify-content-between flex-column-reverse flex-lg-row align-items-center">
                                 <div class="col-lg-5 text-center text-lg-start">
-                                    <h2 class="h2 text-white mb-5 w-100 w-lg-70"><span class="gradient-text">Analytics
-                                            Driven</span> Dashboards
-                                    </h2>
-                                    <p class="paragraph text-white opacity-50">Unlock real-time, actionable
+                                    <h2 class="h2 text-white mb-5 w-100 w-lg-70 text-left gradient-text">Analytics Driven Dashboards</h2>
+                                    <p class="paragraph text-white opacity-50 text-left">Unlock real-time, actionable
                                         insights—built directly into your platform. No third-party tools or
                                         integrations needed; we’ve reimagined analytics for hiring.</p>
                                 </div>
@@ -382,8 +369,8 @@
                 <img src="/wp-content/uploads/2025/07/neom-hero.webp" class="img-fluid" alt="">
             </div>
             <div class="col-lg-5 text-center text-lg-start">
-                <h3 class="text-white h2">NEOM - HYRDD</h3>
-                <p class="paragraph text-white opacity-50">With over 170 companies involved, NEOM selected HYRDD
+                <h3 class="text-white h2 text-left">NEOM - HYRDD</h3>
+                <p class="paragraph text-white opacity-50 text-left">With over 170 companies involved, NEOM selected HYRDD
                     as a centralized AI-powered recruitment
                     platform. The outcome: real-time matching, improved transparency, and accelerated workforce
                     growth aligned with Vision 2030.</p>
@@ -398,26 +385,25 @@
     <div class="container">
         <div class="row">
             <div class="col-lg-12 text-center pb-5" data-aos="zoom-out">
-                <h2 class="h1 text-white w-100 w-lg-70 m-auto">Leaders in the Provision of AI-powered <span
-                        class="text-green">Talent Solutions</span>
+                <h2 class="h1 text-white w-100 w-lg-70 m-auto gradient-text">Leaders in the Provision of AI-powered Talent Solutions</span>
                 </h2>
             </div>
             <div class="col-lg-12 pt-5">
                 <div class="gradient-border-box">
                     <div class="row">
                         <div class="col-lg-4 text-center d-flex flex-column justify-content-center align-items-center">
-                            <i class="ti ti-building-community text-green fs-1 mb-3"></i>
-                            <div class="stat-number h2 text-white" data-target="3500">0</div>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="text-green" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-building-community"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M8 9l5 5v7h-5v-4m0 4h-5v-7l5 -5m1 1v-6a1 1 0 0 1 1 -1h10a1 1 0 0 1 1 1v17h-8" /><path d="M13 7l0 .01" /><path d="M17 7l0 .01" /><path d="M17 11l0 .01" /><path d="M17 15l0 .01" /></svg>
+                            <div class="stat-number h2 text-white mt-3" data-target="3500">0</div>
                             <p class="paragraph text-white opacity-50">Companies Within Our Ecosystem</p>
                         </div>
                         <div class="col-lg-4 text-center d-flex flex-column justify-content-center align-items-center">
-                            <i class="ti ti-shield text-green fs-1 mb-3"></i>
-                            <div class="stat-number h2 text-white" data-target="10">0</div>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="text-green" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-shield"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1 -8.5 15a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3" /></svg>
+                            <div class="stat-number h2 text-white mt-3" data-target="10">0</div>
                             <p class="paragraph text-white opacity-50">International Recognitions</p>
                         </div>
                         <div class="col-lg-4 text-center d-flex flex-column justify-content-center align-items-center">
-                            <i class="ti ti-world text-green fs-1 mb-3"></i>
-                            <div class="stat-number h2 text-white" data-target="8">0</div>
+                           <svg xmlns="http://www.w3.org/2000/svg" class="text-green" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-world"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" /><path d="M3.6 9h16.8" /><path d="M3.6 15h16.8" /><path d="M11.5 3a17 17 0 0 0 0 18" /><path d="M12.5 3a17 17 0 0 1 0 18" /></svg>
+                            <div class="stat-number h2 text-white mt-3" data-target="8">0</div>
                             <p class="paragraph text-white opacity-50">Countries Covered</p>
                         </div>
 
@@ -454,9 +440,9 @@
                         <div class="blog-image mb-4">
                             <?php the_post_thumbnail('full', array()); ?>
                         </div>
-                        <h3 class="h3 text-white"><?php echo wp_trim_words(get_the_title(), 15); ?>
+                        <h3 class="h3 text-white text-left"><?php echo wp_trim_words(get_the_title(), 15); ?>
                         </h3>
-                        <p class="paragraph text-white opacity-50"><?php echo wp_trim_words(get_the_content(), 20); ?></p>
+                        <p class="paragraph text-white opacity-50 text-left"><?php echo wp_trim_words(get_the_content(), 20); ?></p>
                         <div class="d-flex justify-content-center justify-content-lg-start">
                             <a href="<?php the_permalink(); ?>" class="button">Read more</a>
                         </div>

@@ -406,7 +406,7 @@
     <div class="container">
         <div class="row">
             <div class="col-lg-12 text-center" data-aos="zoom-out">
-                <h2 class="h1 text-white">Who Benefits from <span class="text-inviews-gradient">INVIEWS?</span>
+                <h2 class="h1 text-white text-inviews-gradient">Who Benefits from INVIEWS?
                 </h2>
                 <p class="text-white opacity-50 w-100 w-lg-70 m-auto mt-4">
                     Whether you're building national workforces or scaling startups, KABi adapts to your
@@ -451,8 +451,7 @@
     <div class="container">
         <div class="row">
             <div class="col-lg-12 text-center" data-aos="zoom-out">
-                <h2 class="h1 text-white">Why Leading Organizations Choose <span
-                        class="text-inviews-gradient">INVIEWS</span>
+                <h2 class="h1 text-white text-inviews-gradient">Why Leading Organizations Choose INVIEWS
                 </h2>
             </div>
         </div>
@@ -503,7 +502,7 @@
     <div class="container" data-aos="zoom-out">
         <div class="row">
             <div class="col-lg-12 text-center">
-                <h2 class="h1 text-white"><span class="text-inviews-gradient">INVIEWS</span> in Action: Success
+                <h2 class="h1 text-white text-inviews-gradient">INVIEWS in Action: Success
                     Stories</h2>
             </div>
         </div>

@@ -7,8 +7,7 @@
     <div class="container">
         <div class="row justify-content-between text-center">
             <div class="w-100 w-lg-70 m-auto" data-aos="zoom-out">
-                <h2 class="h1 text-white">A Board with Robust Local & International&nbsp;<span
-                        class="text-green">Expertise</span></h2>
+                <h2 class="h1 text-white gradient-text">A Board with Robust Local & International Expertise</h2>
                 <p class="paragraph text-white opacity-50 py-4">
                     Renowned board ensuring business success, sound corporate governance, adoption of strategic
                     thinking with meaningful oversight

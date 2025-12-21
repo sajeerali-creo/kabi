@@ -174,7 +174,7 @@ li {
   font-family: "Arial", sans-serif;
   font-size: 14px;
   letter-spacing: 4px;
-  font-weight: 500;
+  font-weight: 400;
   color: white;
   padding: 12px 24px;
   background: transparent;
@@ -232,7 +232,7 @@ header .menu-container {
 
 header .menu-container .m-menu {
   font-size: 18px;
-  font-weight: 600;
+  font-weight: 400;
   color: var(--white);
   transition: all 0.5s ease;
 }
@@ -331,7 +331,7 @@ header .logo-main {
 }
 
 .head-menu {
-  font-weight: 600;
+  font-weight: 400;
   color: var(--white);
   opacity: 1 !important;
 }
@@ -470,8 +470,8 @@ header .logo-main {
 }
 
 .text-hyrdd-gradient {
-  font-weight: 600;
-  background: linear-gradient(269.81deg, #236D9B 34.93%, #65B6D6 66.45%);
+  font-weight: 400;
+    background: linear-gradient(90deg, #FFFFFF 0%, #236D9B 48.56%, #65B6D6 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -516,6 +516,7 @@ div {
 .h1 {
   font-size: 29px;
   color: var(--white);
+  font-weight: 400;
 }
 
 @media (min-width: 992px) {
@@ -531,15 +532,15 @@ div {
 
 .gradient-text {
   font-style: normal;
-  font-weight: 600;
-  background: linear-gradient(92.95deg, #41A575 65.9%, #3361A9 97.55%);
+  font-weight: 400;
+  background: linear-gradient(90deg, #FFFFFF 0%, #00A871 48.56%, #1C6CA7 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
 .text-inviews-gradient {
-  font-weight: 600;
+  font-weight: 400;
   background: linear-gradient(90.12deg, #369B71 35.03%, #96CEB5 64.89%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -636,7 +637,7 @@ div {
 }
 
 .box-hyrdd h2 {
-  font-weight: 600;
+  font-weight: 400;
   font-size: 32px;
   background: linear-gradient(270deg, #236D9B 0%, #65B6D6 93.18%);
   -webkit-background-clip: text;
@@ -662,7 +663,7 @@ div {
 }
 
 .box-tra h2 {
-  font-weight: 600;
+  font-weight: 400;
   font-size: 24px;
   background: linear-gradient(270deg, #236D9B 0%, #65B6D6 93.18%);
   -webkit-background-clip: text;
@@ -684,7 +685,7 @@ div {
 }
 
 .box-inviews h2 {
-  font-weight: 600;
+  font-weight: 400;
   font-size: 32px;
   background: linear-gradient(180deg, #369B71 0%, #96CEB5 100%);
   -webkit-background-clip: text;
@@ -706,7 +707,7 @@ div {
 }
 
 .box-jobbit h2 {
-  font-weight: 600;
+  font-weight: 400;
   font-size: 32px;
   background: linear-gradient(90deg, #290064 -273.45%, #360083 -224.97%, #3E0096 -169.32%, #5000C2 -122.63%, #691ADA -77.75%, #7F37E7 -29.27%, #9B60EF 13.82%, #B588F4 58.7%, #EFE6FD 100%);
   -webkit-background-clip: text;
@@ -820,7 +821,7 @@ div {
   padding: 6px 14px;
   font-size: 14px;
   border-radius: 50px;
-  font-weight: 500;
+  font-weight: 400;
   margin-bottom: 15px;
 }
 
@@ -881,6 +882,11 @@ div {
   background: rgba(255, 255, 255, 0.05);
   border-radius: 20px;
   padding: 40px;
+}
+@media (min-width: 992px) {
+  .box-transp {
+    min-height: 250px;
+  }
 }
 
 .offset {
@@ -1213,7 +1219,7 @@ details[open] .icon-arrow {
 }
 
 .card-hyrddv2 h2 {
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .card-inviewsv2 {
@@ -1229,7 +1235,7 @@ details[open] .icon-arrow {
 }
 
 .card-inviewsv2 h2 {
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .card-jobbitv2 {
@@ -1245,7 +1251,7 @@ details[open] .icon-arrow {
 }
 
 .card-jobbitv2 h2 {
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .box-height {
@@ -1427,7 +1433,7 @@ textarea {
 
 .slider-title {
   font-size: 2.25rem;
-  font-weight: 600;
+  font-weight: 400;
   color: #fff;
 }
 
@@ -1791,7 +1797,7 @@ textarea {
   background-color: #42a575 !important;
   box-shadow: 0 0 0 3px #025839 !important;
   color: #ffffff !important;
-  font-weight: 500 !important;
+  font-weight: 400 !important;
 }
 
 .limited-lines {
@@ -2002,7 +2008,7 @@ textarea {
   text-align: center;
   border-radius: 8px;
   color: #fff;
-  font-weight: 600;
+  font-weight: 400;
   margin: 0;
 }
 
@@ -2058,7 +2064,7 @@ textarea {
   background-color: #42a575 !important;
   box-shadow: 0 0 0 3px #025839 !important;
   color: #ffffff !important;
-  font-weight: 500 !important;
+  font-weight: 400 !important;
 }
 
 .mc_input {
@@ -2156,6 +2162,15 @@ textarea {
     border-radius: 35px;
 	flex: 0 0 auto;
 }
-
+.text-left{
+  text-align: left;
+}
+.rtl .text-left{
+  text-align: right;
+}
+.f-w-300{ font-weight: 300;} 
+.fs-14{
+font-size: 14px;
+}
 /*# sourceMappingURL=main.css.map */
 /*# sourceMappingURL=main.css.map */

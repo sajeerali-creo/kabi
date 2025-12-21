@@ -87,7 +87,7 @@
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-lg-12 text-center mb-5" data-aos="zoom-out">
-                <h2 class="h1 text-white">What Makes <span class="text-jobbit">JOBBIT</span> Different?</h2>
+                <h2 class="h1 text-white text-jobbit">What Makes JOBBIT Different?</h2>
             </div>
             <div class="col-lg-10">
                 <div class="row">
@@ -389,7 +389,7 @@
     <div class="container">
         <div class="row align-items-center justify-content-between">
             <div class="col-lg-5">
-                <h3 class="h1">Why Employers Choose <span class="text-jobbit">JOBBIT?</span></h3>
+                <h3 class="h1 text-jobbit">Why Employers Choose JOBBIT?</h3>
                 <p class="paragraph opacity-50 text-white">JOBBIT empowers SMEs to hire efficiently with real-time AI
                     matching.</p>
             </div>
