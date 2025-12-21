@@ -7,7 +7,7 @@
     <div class="container">
         <div class="row align-items-center text-center justify-content-center text-center">
             <div class="col-lg-12" data-aos="zoom-out">
-                <h1 class="text-white h1">Empowering Hiring with <span class="text-green">AI</span></span>
+                <h1 class="text-white h1 gradient-text">Empowering Hiring with AI
                 </h1>
                 <p class="paragraph text-white mt-5 w-100 w-lg-70 m-auto">KABi’s AI-powered solutions help
                     enterprises, governments, and growing companies streamline hiring, enhance recruitment, and
@@ -107,13 +107,13 @@
                 <!-- You can duplicate `.carousel-slide` for more slides -->
             </div>
             <div class="carousel-controls">
-<!--                 <button class="prev"><i class="ti ti-arrow-left"></i></button> -->
+                <!--                 <button class="prev"><i class="ti ti-arrow-left"></i></button> -->
                 <div class="dots">
                     <span class="dot active">1</span>
                     <span class="dot">2</span>
                     <span class="dot">3</span>
                 </div>
-<!--                 <button class="next"><i class="ti ti-arrow-right"></i></button> -->
+                <!--                 <button class="next"><i class="ti ti-arrow-right"></i></button> -->
             </div>
         </div>
 
@@ -141,7 +141,8 @@
                             <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/logo-samsung.webp" alt="">
                         </div>
                     </div>
-                    <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/samsung.webp" class="main-image" alt="">
+                    <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/samsung.webp" class="main-image"
+                        alt="">
                 </div>
             </div>
         </div>
@@ -212,13 +213,13 @@
                 <!-- You can duplicate `.carousel-slide` for more slides -->
             </div>
             <div class="carousel-controls">
-<!--                 <button class="prev"><i class="ti ti-arrow-left"></i></button> -->
+                <!--                 <button class="prev"><i class="ti ti-arrow-left"></i></button> -->
                 <div class="dots">
                     <span class="dot active">1</span>
                     <span class="dot">2</span>
                     <span class="dot">3</span>
                 </div>
-<!--                 <button class="next"><i class="ti ti-arrow-right"></i></button> -->
+                <!--                 <button class="next"><i class="ti ti-arrow-right"></i></button> -->
             </div>
         </div>
 
@@ -315,13 +316,13 @@
                 <!-- You can duplicate `.carousel-slide` for more slides -->
             </div>
             <div class="carousel-controls">
-<!--                 <button class="prev"><i class="ti ti-arrow-left"></i></button> -->
+                <!--                 <button class="prev"><i class="ti ti-arrow-left"></i></button> -->
                 <div class="dots">
                     <span class="dot active">1</span>
                     <span class="dot">2</span>
                     <span class="dot">3</span>
                 </div>
-<!--                 <button class="next"><i class="ti ti-arrow-right"></i></button> -->
+                <!--                 <button class="next"><i class="ti ti-arrow-right"></i></button> -->
             </div>
         </div>
 
@@ -346,10 +347,12 @@
                 <div class="col-lg-6 relative" data-aos="fade-in">
                     <div class="over-lay-box">
                         <div class="p-5">
-                            <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/logo-health-holding.webp" alt="">
+                            <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/logo-health-holding.webp"
+                                alt="">
                         </div>
                     </div>
-                    <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/helath-holding.webp" class="main-image" alt="">
+                    <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/helath-holding.webp" class="main-image"
+                        alt="">
                 </div>
             </div>
         </div>
@@ -417,13 +420,13 @@
                 <!-- You can duplicate `.carousel-slide` for more slides -->
             </div>
             <div class="carousel-controls">
-<!--                 <button class="prev"><i class="ti ti-arrow-left"></i></button> -->
+                <!--                 <button class="prev"><i class="ti ti-arrow-left"></i></button> -->
                 <div class="dots">
                     <span class="dot active">1</span>
                     <span class="dot">2</span>
                     <span class="dot">3</span>
                 </div>
-<!--                 <button class="next"><i class="ti ti-arrow-right"></i></button> -->
+                <!--                 <button class="next"><i class="ti ti-arrow-right"></i></button> -->
             </div>
         </div>
 
@@ -452,7 +455,8 @@
                             <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/logo-takamal.webp" alt="">
                         </div>
                     </div>
-                    <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/thakamol.webp" class="main-image" alt="">
+                    <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/thakamol.webp" class="main-image"
+                        alt="">
                 </div>
             </div>
         </div>
@@ -521,13 +525,13 @@
                 <!-- You can duplicate `.carousel-slide` for more slides -->
             </div>
             <div class="carousel-controls">
-<!--                 <button class="prev"><i class="ti ti-arrow-left"></i></button> -->
+                <!--                 <button class="prev"><i class="ti ti-arrow-left"></i></button> -->
                 <div class="dots">
                     <span class="dot active">1</span>
                     <span class="dot">2</span>
                     <span class="dot">3</span>
                 </div>
-<!--                 <button class="next"><i class="ti ti-arrow-right"></i></button> -->
+                <!--                 <button class="next"><i class="ti ti-arrow-right"></i></button> -->
             </div>
         </div>
 

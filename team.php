@@ -42,42 +42,42 @@
     <div class="container">
         <div class="row">
             <div class="col-lg-4 d-flex justify-content-center mb-4" data-aos="zoom-out">
-                <div class="team-box text-center text-lg-start">
+                <div class="team-box text-left">
                     <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/khalid.webp" class="m-auto m-lg-0">
                     <h3>Khalid Aloraij</h3>
                     <p>Vice Chairman</p>
                 </div>
             </div>
             <div class="col-lg-4 d-flex justify-content-center mb-4" data-aos="zoom-out">
-                <div class="team-box text-center text-lg-start">
+                <div class="team-box text-left">
                     <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/abdullha.webp" class="m-auto m-lg-0">
                     <h3>Abdulla Alsuweilmi</h3>
                     <p>Board Member</p>
                 </div>
             </div>
             <div class="col-lg-4 d-flex justify-content-center mb-4" data-aos="zoom-out">
-                <div class="team-box text-center text-lg-start">
+                <div class="team-box text-left">
                     <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/mohamad.webp" class="m-auto m-lg-0">
                     <h3>Mohamad Alyahya</h3>
                     <p>Board Member</p>
                 </div>
             </div>
             <div class="col-lg-4 d-flex justify-content-center mb-4" data-aos="zoom-out">
-                <div class="team-box text-center text-lg-start">
+                <div class="team-box text-left">
                     <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/ahmad.webp" class="m-auto m-lg-0">
                     <h3>Dr. Ahmad Khamis</h3>
                     <p>Board Member</p>
                 </div>
             </div>
             <div class="col-lg-4 d-flex justify-content-center mb-4" data-aos="zoom-out">
-                <div class="team-box text-center text-lg-start">
+                <div class="team-box text-left">
                     <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/ibrahim.webp" class="m-auto m-lg-0">
                     <h3>Dr. Ibrahim Alzimami</h3>
                     <p>Board Member</p>
                 </div>
             </div>
             <div class="col-lg-4 d-flex justify-content-center mb-4" data-aos="zoom-out">
-                <div class="team-box text-center text-lg-start">
+                <div class="team-box text-left">
                     <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/badar.webp" class="m-auto m-lg-0">
                     <h3>Dr. Bader Alrabiah</h3>
                     <p>Board Member</p>
@@ -101,56 +101,56 @@
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-lg-3 d-flex justify-content-center mb-4" data-aos="zoom-out">
-                <div class="team-box text-center text-lg-start">
+                <div class="team-box text-left">
                     <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/khalid.webp" class="m-auto m-lg-0">
                     <h3>Khalid Aloraij</h3>
                     <p>Chief Executive Officer</p>
                 </div>
             </div>
             <div class="col-lg-3 d-flex justify-content-center mb-4" data-aos="zoom-out">
-                <div class="team-box text-center text-lg-start">
+                <div class="team-box text-left">
                     <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/ahmad.webp" class="m-auto m-lg-0">
                     <h3>Dr. Ahmad Khamis</h3>
                     <p>Deputy CEO</p>
                 </div>
             </div>
             <div class="col-lg-3 d-flex justify-content-center mb-4" data-aos="zoom-out">
-                <div class="team-box text-center text-lg-start">
+                <div class="team-box text-left">
                     <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/ibrahim.webp" class="m-auto m-lg-0">
                     <h3>Dr. Ibrahim Alzimami</h3>
                     <p>Chief Operating Officer</p>
                 </div>
             </div>
             <!-- <div class="col-lg-3 d-flex justify-content-center mb-4" data-aos="zoom-out">
-                <div class="team-box text-center text-lg-start">
+                <div class="team-box text-left">
                     <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/badar.webp" class="m-auto m-lg-0">
                     <h3>Dr. Bader Alrabiah</h3>
                     <p>Chief Growth Officer</p>
                 </div>
             </div> -->
             <div class="col-lg-3 d-flex justify-content-center mb-4" data-aos="zoom-out">
-                <div class="team-box text-center text-lg-start">
+                <div class="team-box text-left">
                     <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/aloraij.webp" class="m-auto m-lg-0">
                     <h3>Eng. Abdulaziz Aloraij</h3>
                     <p>Chief Technology Officer</p>
                 </div>
             </div>
             <div class="col-lg-3 d-flex justify-content-center mb-4" data-aos="zoom-out">
-                <div class="team-box text-center text-lg-start">
+                <div class="team-box text-left">
                     <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/mashael.webp" class="m-auto m-lg-0">
                     <h3>Mashael Alkadi</h3>
                     <p>Executive Director of HC & Advisory</p>
                 </div>
             </div>
             <div class="col-lg-3 d-flex justify-content-center mb-4" data-aos="zoom-out">
-                <div class="team-box text-center text-lg-start">
+                <div class="team-box text-left">
                     <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/modallha.webp" class="m-auto m-lg-0">
                     <h3>Mohamad Modallal</h3>
                     <p>AI Technology Lead</p>
                 </div>
             </div>
             <div class="col-lg-3 d-flex justify-content-center mb-4" data-aos="zoom-out">
-                <div class="team-box text-center text-lg-start">
+                <div class="team-box text-left">
                     <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/salah.webp" class="m-auto m-lg-0">
                     <h3>Salah Assi</h3>
                     <p>Executive Director - Technology</p>

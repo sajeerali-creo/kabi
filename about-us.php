@@ -8,7 +8,7 @@
     <div class="container">
         <div class="row align-items-center flex-column-reverse flex-lg-row">
             <div class="col-lg-6" data-aos="zoom-out">
-                <h1 class="h1">Pioneering the Future of Talent in the Region</h1>
+                <h1 class="h1 gradient-text">Pioneering the Future of Talent in the Region</h1>
                 <p class="paragraph text-white mt-5">KABi delivers AI-powered HR solutions for recruitment,
                     assessment, and talent development, helping organizations scale faster.</p>
             </div>

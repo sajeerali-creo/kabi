@@ -418,9 +418,7 @@
         <div class="row pb-5">
             <div class="col-lg-12 text-center" data-aos="zoom-out">
                 <h2 class="h1 text-white mb-4">KABi Insights & Blogs</h2>
-                <p class="paragraph text-white opacity-50 w-100 w-lg-70 m-auto">Our clients witnessed business
-                    agility, improved performance, leadership in AI adoption in HR & more importantly digital
-                    transformation</p>
+                <p class="paragraph text-white opacity-50 w-100 w-lg-70 m-auto">Expert insights, trends, and perspectives on AI-driven HR, talent strategy, and digital transformation</p>
             </div>
         </div>
         <div class="row">
@@ -461,9 +459,7 @@
         <div class="row pb-5">
             <div class="col-lg-12 text-center" data-aos="zoom-out">
                 <h2 class="h1 text-white mb-4">Certificates </h2>
-                <p class="paragraph text-white opacity-50 w-100 w-lg-70 m-auto">Used by forward-thinking
-                    organizations across sectors, our AI-driven tools deliver measurable impact — from
-                    streamlined hiring to scalable workforce planning.</p>
+                <p class="paragraph text-white opacity-50 w-100 w-lg-70 m-auto">Globally recognized certifications that reflect our commitment to security, quality, and AI excellence.</p>
             </div>
         </div>
         <div class="row">

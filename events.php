@@ -7,7 +7,7 @@
     <div class="container">
         <div class="row align-items-center text-center justify-content-center text-center">
             <div class="col-lg-12" data-aos="zoom-out">
-                <h1 class="text-white h1"> <span class="text-green">KABi</span> on the Global Stage</h1>
+                <h1 class="text-white h1 gradient-text"> KABi on the Global Stage</h1>
                 <p class="paragraph text-white mt-5 w-100 w-lg-70 m-auto"> We proudly participate in leading HR,
                     AI, and technology events across the region—sharing insights, showcasing innovation, and
                     shaping the future of work alongside industry leaders.</p>

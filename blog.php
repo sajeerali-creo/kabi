@@ -7,7 +7,8 @@
     <div class="container">
         <div class="row align-items-center text-center justify-content-center text-center">
             <div class="col-lg-12" data-aos="zoom-out">
-                <h1 class="text-white h1">Our Blog, Our Way of&nbsp;<span class="text-green">Thinking About Things</span>
+                <h1 class="text-white h1 gradient-text">Our Blog, Our Way of Thinking About
+                        Things
                 </h1>
                 <p class="paragraph text-white mt-5 w-100 w-lg-70 m-auto">We share with our audience articles &
                     insights about human capital best practices, technology & AI to keep everyone up to date</p>

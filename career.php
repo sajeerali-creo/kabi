@@ -7,7 +7,7 @@
     <div class="container">
         <div class="row justify-content-between">
             <div class="col-lg-5">
-                <h2 class="h1 text-white">Shape Your Future <span class="text-green">With Us</span></h2>
+                <h2 class="h1 text-white gradient-text">Shape Your Future With Us</h2>
                 <p class="paragraph text-white opacity-50 py-4">
                     KABi offers a collaborative culture of innovation, change, inclusion & growth. Be part of
                     our team today and apply for the suitable job for you.
@@ -19,8 +19,8 @@
             <div class="col-lg-7">
                 <div class="box-tra d-flex justify-content-between flex-column-reverse flex-lg-row mb-4">
                     <div class="w-100 px-5 py-4">
-                        <h2 class="gradient-text text-center text-lg-start">Experienced Professionals</h2>
-                        <p class="paragraph text-white  text-center text-lg-start">Take your career to the next level.
+                        <h2 class="gradient-text text-left">Experienced Professionals</h2>
+                        <p class="paragraph text-white  text-left">Take your career to the next level.
                             Join a team where
                             your ideas shape the future and your expertise drives real impact.</p>
                     </div>
@@ -31,8 +31,8 @@
                 </div>
                 <div class="box-tra d-flex justify-content-between flex-column-reverse flex-lg-row mb-4">
                     <div class="w-100 px-5 py-4">
-                        <h2 class="gradient-text  text-center text-lg-start">Fresh Graduates</h2>
-                        <p class="paragraph text-white  text-center text-lg-start">Gain hands-on experience, work on
+                        <h2 class="gradient-text  text-left">Fresh Graduates</h2>
+                        <p class="paragraph text-white  text-left">Gain hands-on experience, work on
                             meaningful projects,
                             and explore your future with us.</p>
                     </div>
@@ -43,8 +43,8 @@
                 </div>
                 <div class="box-tra d-flex justify-content-between flex-column-reverse flex-lg-row mb-4">
                     <div class="w-100 px-5 py-4">
-                        <h2 class="text-white  text-center text-lg-start">Internships & Co-Ops</h2>
-                        <p class="paragraph text-white  text-center text-lg-start">Develop real-world skills, contribute
+                        <h2 class="text-white  text-left">Internships & Co-Ops</h2>
+                        <p class="paragraph text-white  text-left">Develop real-world skills, contribute
                             to impactful
                             projects, and discover where your passion can take you.</p>
                     </div>
@@ -57,12 +57,10 @@
     </div>
 </section>
 
-
-
 <section class="padding-bottom">
     <div class="container text-center">
-        <h2 class="h1 text-white w-100 w-lg-70 m-auto">What You Work For Should Reflect <span class="gradient-text">What
-                You Stand For.</span></h2>
+        <h2 class="h1 text-white w-100 w-lg-70 m-auto gradient-text">What You Work For Should Reflect What
+            You Stand For.</h2>
         <p class="paragraph text-white opacity-50 pt-5 w-lg-70 m-auto w-100">
             Explore a collaborative culture of inclusion, growth, and originality, supported by resources that
             make a difference in your life.
@@ -111,7 +109,8 @@
             <div class="col-lg-4 mb-4 mb-lg-0">
                 <div class="box-tra p-5 h-job">
                     <i class="mb-3">
-                        <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/kabi-lgo.svg" class="logo-small" alt="">
+                        <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/kabi-lgo.svg" class="logo-small"
+                            alt="">
                     </i>
                     <h3 class="fs-4 mt-4 text-flame w-lg-70 1-100">Business Development Lead</h3>
                     <p class="text-white">Riyadh, Saudi Arabia
@@ -124,7 +123,8 @@
             <div class="col-lg-4 mb-4 mb-lg-0">
                 <div class="box-tra p-5 h-job">
                     <i class="mb-3">
-                        <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/kabi-lgo.svg" class="logo-small" alt="">
+                        <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/kabi-lgo.svg" class="logo-small"
+                            alt="">
                     </i>
                     <h3 class="fs-4 mt-4 text-flame">Human Capital Trainee (Tamheer)</h3>
                     <p class="text-white">Riyadh, Saudi Arabia
@@ -137,7 +137,8 @@
             <div class="col-lg-4 mb-4 mb-lg-0">
                 <div class="box-tra p-5 h-job">
                     <i class="mb-3">
-                        <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/kabi-lgo.svg" class="logo-small" alt="">
+                        <img src="https://staging.kabi.ai/wp-content/uploads/2025/07/kabi-lgo.svg" class="logo-small"
+                            alt="">
                     </i>
                     <h3 class="fs-4 mt-4 text-flame">Business development Specialists</h3>
                     <p class="text-white">Riyadh, Saudi Arabia
@@ -157,8 +158,8 @@
 <section class="padding-bottom">
     <div class="container">
         <div class="hero-box-m gradient-border-box text-center">
-            <h3 class="h1 text-white  w-lg-70 m-auto w-100">Join Our Team and Assist With <span
-                    class="gradient-text">Characterizing It</span></h3>
+            <h3 class="h1 text-white  w-lg-70 m-auto w-100 gradient-text">Join Our Team and Assist With Characterizing
+                It</h3>
 
             <p class="paragraph text-white opacity-50 pt-5 w-lg-70 m-auto w-100">
                 Explore a collaborative culture of inclusion, growth, and originality, supported by resources
