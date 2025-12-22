@@ -143,23 +143,18 @@
                                         </div>
                                         <div class="d-flex gap-3">
                                             <div class="line-bullet"></div>
-                                            <p class="paragraph text-white">Surfaces hidden potential
-                                                <span class="opacity-50"> by spotting transferable skills other
-                                                    tools miss.</span>
+                                            <p class="paragraph text-white opacity-50">Surfaces hidden potential by spotting transferable skills other
+                                                    tools miss.
                                             </p>
                                         </div>
                                         <div class="d-flex gap-3">
                                             <div class="line-bullet"></div>
-                                            <p class="paragraph text-white opacity-50">Surfaces hidden potential
-                                                <span class="opacity-1"> clear match score</span>
-                                                and reason for every candidate.
+                                            <p class="paragraph text-white opacity-50">Surfaces hidden potential clear match score and reason for every candidate.
                                             </p>
                                         </div>
                                         <div class="d-flex gap-3">
                                             <div class="line-bullet"></div>
-                                            <p class="paragraph text-white opacity-50">Gets smarter after every
-                                                hire, <span class="opacity-1">learning from outcomes</span> to
-                                                improve the next search.
+                                            <p class="paragraph text-white opacity-50">Gets smarter after every hire, learning from outcomes to improve the next search.
                                             </p>
                                         </div>
                                         <!-- Add other content here -->
